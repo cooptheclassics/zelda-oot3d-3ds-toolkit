@@ -1,0 +1,19 @@
+{
+  "schema": 1,
+  "id": "zelda-oot3d-3ds-toolkit",
+  "name": "The Legend of Zelda: Ocarina of Time 3D Co-op Kit",
+  "system": "Nintendo 3DS",
+  "edition": "USA v1.0",
+  "mode": "2-4 players explore Hyrule together",
+  "requirements": "The Legend of Zelda: Ocarina of Time 3D USA v1.0 ROM, Nintendo 3DS emulator or port, Node 24.10+",
+  "players": [
+    2,
+    3,
+    4
+  ],
+  "repository": "cooptheclassics/zelda-oot3d-3ds-toolkit",
+  "branch": "main",
+  "version": "0.1.0",
+  "license": "0BSD",
+  "entry": "src/session.mjs"
+}
